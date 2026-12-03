@@ -78,3 +78,7 @@ More models on the same hardware, added as their runs finish.
 ## Who made this
 
 [New Mill Technology](https://github.com/newmilltechnology). We also maintain a Windows build of the Avalon inference engine: [newmilltechnology/Avalon](https://github.com/newmilltechnology/Avalon).
+
+## Licence
+
+Results, data and docs: [CC BY 4.0](LICENSE-DATA.md), credit New Mill Technology. Code: [MIT](LICENSE).
