@@ -1,0 +1,10 @@
+model,engine,context_loaded,prompt_tokens_median,warm_samples,read_tok_s_median,read_tok_s_min,read_tok_s_max,write_tok_s_median,write_tok_s_min,write_tok_s_max,time_to_first_token_s_median,vram_mib_max,gpu_power_w_median
+Qwen3.8-Flash-Next UD-IQ4_XS,Strata,262144,2573,2,2114,2108,2119,71.2,69.7,72.7,1.22,15446,148
+Qwen3.8-Flash-Next UD-IQ4_XS,Strata,262144,19801,3,3502,3470,3507,66.9,65.7,70.8,5.66,15448,171
+Qwen3.8-Flash-Next UD-IQ4_XS,Strata,262144,77277,2,3642,3618,3665,67.0,64.2,69.8,21.22,15453,201
+Qwen3.5-2B Q8_0,llama.cpp,262144,2531,2,14781,14655,14907,252.1,252.0,252.2,0.17,6608,179
+Qwen3.5-2B Q8_0,llama.cpp,262144,19759,3,17817,17556,18325,234.9,233.8,235.6,1.11,6599,191
+Qwen3.5-2B Q8_0,llama.cpp,262144,77235,2,14476,14316,14636,193.8,193.5,194.0,5.34,6599,231
+Qwen3.5-0.8B Q8_0,llama.cpp,262144,2531,2,19158,18946,19369,383.7,377.1,390.3,0.13,6123,150
+Qwen3.5-0.8B Q8_0,llama.cpp,262144,19759,3,24749,24262,25639,343.7,343.4,356.0,0.8,6098,175
+Qwen3.5-0.8B Q8_0,llama.cpp,262144,77235,2,18525,18280,18771,268.0,267.9,268.1,4.17,6046,224

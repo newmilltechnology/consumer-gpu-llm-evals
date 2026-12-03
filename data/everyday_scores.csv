@@ -1,0 +1,17 @@
+model,section,correct,total,percent,ci95_low,ci95_high,easiest_tier,tier_2,tier_3,hardest_tier
+Qwen3.8-Flash-Next UD-IQ4_XS,Long reading,26,40,65.0,50.0,80.0,9/10,10/10,7/10,0/10
+Qwen3.8-Flash-Next UD-IQ4_XS,Instruction following,38,40,95.0,87.5,100.0,10/10,10/10,8/10,10/10
+Qwen3.8-Flash-Next UD-IQ4_XS,Tool calling,25,40,62.5,47.5,77.5,10/10,9/10,6/10,0/10
+Qwen3.8-Flash-Next UD-IQ4_XS,Conversation,23,40,57.5,42.5,72.5,10/10,9/10,2/10,2/10
+Qwen3.5-9B Q8_0,Long reading,15,40,37.5,22.5,52.5,9/10,5/10,1/10,0/10
+Qwen3.5-9B Q8_0,Instruction following,21,40,52.5,37.5,67.5,9/10,7/10,4/10,1/10
+Qwen3.5-9B Q8_0,Tool calling,19,40,47.5,32.5,62.5,10/10,9/10,0/10,0/10
+Qwen3.5-9B Q8_0,Conversation,22,40,55.0,40.0,70.0,10/10,10/10,2/10,0/10
+Qwen3.5-2B Q8_0,Long reading,0,40,0.0,0.0,0.0,0/10,0/10,0/10,0/10
+Qwen3.5-2B Q8_0,Instruction following,13,40,32.5,17.5,47.5,8/10,4/10,0/10,1/10
+Qwen3.5-2B Q8_0,Tool calling,12,40,30.0,17.5,45.0,8/10,4/10,0/10,0/10
+Qwen3.5-2B Q8_0,Conversation,15,40,37.5,22.5,52.5,6/10,9/10,0/10,0/10
+Qwen3.5-0.8B Q8_0,Long reading,0,40,0.0,0.0,0.0,0/10,0/10,0/10,0/10
+Qwen3.5-0.8B Q8_0,Instruction following,1,40,2.5,0.0,7.5,1/10,0/10,0/10,0/10
+Qwen3.5-0.8B Q8_0,Tool calling,3,40,7.5,0.0,17.5,3/10,0/10,0/10,0/10
+Qwen3.5-0.8B Q8_0,Conversation,6,40,15.0,5.0,27.5,2/10,4/10,0/10,0/10

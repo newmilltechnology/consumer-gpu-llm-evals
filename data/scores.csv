@@ -1,0 +1,9 @@
+model,benchmark,correct,total,percent,ci95_low,ci95_high,answers_cut_at_length_cap
+Qwen3.8-Flash-Next UD-IQ4_XS,GPQA Diamond,177,198,89.4,84.8,93.4,0
+Qwen3.8-Flash-Next UD-IQ4_XS,LiveCodeBench v6,88,100,88.0,81.0,94.0,0
+Qwen3.5-9B Q8_0,GPQA Diamond,158,198,79.8,74.2,84.8,2
+Qwen3.5-9B Q8_0,LiveCodeBench v6,48,100,48.0,38.0,58.0,8
+Qwen3.5-2B Q8_0,GPQA Diamond,108,198,54.5,47.5,61.6,4
+Qwen3.5-2B Q8_0,LiveCodeBench v6,22,100,22.0,14.0,30.0,26
+Qwen3.5-0.8B Q8_0,GPQA Diamond,30,198,15.2,10.1,20.2,3
+Qwen3.5-0.8B Q8_0,LiveCodeBench v6,12,100,12.0,6.0,19.0,19
