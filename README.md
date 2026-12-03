@@ -50,8 +50,9 @@ Each section runs from easy to very hard, with the hardest problems built to cha
 - GPU: NVIDIA RTX 5070 Ti, 16 GB
 - CPU: AMD Ryzen 9 9950X
 - RAM: 192 GB DDR5
-- OS: Windows [version to confirm]
-- Engines: llama.cpp build b11435; Strata [version to confirm]
+- OS: Windows 11 Pro (build 26300)
+- NVIDIA driver 610.88
+- Engines: llama.cpp b11435 (official Windows CUDA 13.4 build); Strata 0.2.10 (engine build 0.1.56)
 
 ## How it was measured
 

@@ -2,9 +2,10 @@
 
 ## Hardware and software
 
-- One desktop: NVIDIA RTX 5070 Ti 16 GB, AMD Ryzen 9 9950X, 192 GB DDR5, Windows [version to confirm].
-- NVIDIA driver [to confirm], CUDA [to confirm].
-- Engines: llama.cpp build b11435 (`llama-server`) for the Qwen3.5 models; Strata [version to confirm] for Qwen3.8-Flash-Next.
+- One desktop: NVIDIA RTX 5070 Ti 16 GB, AMD Ryzen 9 9950X, 192 GB DDR5, Windows 11 Pro build 26300.
+- NVIDIA driver 610.88. CUDA toolkit 13.4.
+- Engines: llama.cpp b11435 (`llama-server`, commit 43fe9c642, the official Windows CUDA 13.4 release) for the Qwen3.5 models; Strata 0.2.10 (engine build 0.1.56) for Qwen3.8-Flash-Next.
+- Versions were read on 2026-12-03, just after the runs (27 November to 1 December 2026).
 - One model loaded at a time, one request at a time (`--parallel 1`).
 
 ## Models and settings
@@ -12,7 +13,7 @@
 | Model | File | Engine | Context | Sampling | Output limits |
 |---|---|---|---|---|---|
 | Qwen3.8-Flash-Next | Unsloth UD-IQ4_XS GGUF | Strata | 262,144 | temperature 1.0, top_p 0.95, top_k 20, min_p 0, presence penalty 0 | up to 65,536 tokens per answer |
-| Qwen3.5-9B | Q8_0 GGUF | llama.cpp [build to confirm] | 262,144 | temperature 1.0, top_p 0.95, top_k 20, min_p 0, presence penalty 1.5, thinking on | thinking capped at 32,768 tokens; up to 65,536 tokens per answer |
+| Qwen3.5-9B | Q8_0 GGUF | llama.cpp b11435 | 262,144 | temperature 1.0, top_p 0.95, top_k 20, min_p 0, presence penalty 1.5, thinking on | thinking capped at 32,768 tokens; up to 65,536 tokens per answer |
 | Qwen3.5-2B | Q8_0 GGUF | llama.cpp b11435 | 262,144 | same as 9B | same as 9B |
 | Qwen3.5-0.8B | Q8_0 GGUF | llama.cpp b11435 | 262,144 | same as 9B | same as 9B |
 
