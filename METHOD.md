@@ -49,4 +49,4 @@ Sampling follows each model's card. Thinking text is never stored or scored; onl
 - One run per model. Ranges cover question sampling, not run-to-run variation.
 - Quantized files, not the full-precision weights the makers report on.
 - Answers cut off at the length limit count as wrong. The count per model is in `data/scores.csv`.
-- Qwen3.5-9B's speed run used nearly all of the card's memory and was far slower than expected, so it is held back until re-run.
+- Qwen3.5-9B at 262K context used nearly all of the card's memory and was far slower than expected, in two separate runs. Its speed is reported as measured, with that note.

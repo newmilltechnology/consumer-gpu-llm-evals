@@ -28,6 +28,17 @@ One RTX 5070 Ti 16 GB, each model loaded at 262,144 context, one request at a ti
 
 Samples per figure: 2 at ~2.5K, 3 at ~20K, 2 at ~77K. Raw figures: [../data/speed.csv](../data/speed.csv).
 
-## Held back
+## Qwen3.5-9B Q8_0 at 262K context: doesn't fit well
 
-Qwen3.5-9B Q8_0: its speed run used nearly all of the card's memory (15,524 MiB) and wrote at 16 to 45 tokens per second, far below what a 9B model should manage on this card. We think the 262K context pushed part of it out of GPU memory, but haven't confirmed it. It will be re-run before its numbers go here.
+Same settings as above, two separate runs (28 November and 3 December 2026):
+
+| | ~2.5K prompt | ~20K prompt | ~77K prompt |
+|---|---|---|---|
+| Writing, 28 Nov | 45.2 (45.2–45.3) | 31.8 (31.8–31.8) | 16.1 (16.1–16.1) |
+| Writing, 3 Dec | 37.3 (37.1–37.5) | 26.4 (26.4–26.5) | 12.5 (12.1–12.8) |
+| Reading, 28 Nov | 360 tok/s, 7.0 s | 313 tok/s, 63 s | 208 tok/s, 372 s |
+| Reading, 3 Dec | 393 tok/s, 6.4 s | 330 tok/s, 60 s | 206 tok/s, 374 s |
+| GPU memory, highest | 15,500–15,537 MiB | 15,524–15,544 MiB | 15,521–15,704 MiB |
+| GPU power, median | 118–124 W | 88 W | 74 W |
+
+Reading speed here is a few hundred tokens per second, against thousands for the other models, and GPU power falls as the prompt grows. Both point to the GPU waiting on memory rather than working. We think the 262K context cache pushes part of the model out of GPU memory, but haven't confirmed it. A run at a smaller context or with a smaller quant should show what the 9B does when it fits; we haven't measured that yet.

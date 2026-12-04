@@ -9,13 +9,13 @@ Every number here was measured on one desktop with a single 16 GB graphics card,
 | Model (quant, engine) | GPQA Diamond | LiveCodeBench v6 | Writing speed | Fits in 16 GB at 262K context? |
 |---|---|---|---|---|
 | Qwen3.8-Flash-Next (UD-IQ4_XS, Strata) | **89.4%** (84.8–93.4) | **88%** (81–94) | 67–71 tok/s | Yes, 15.1 GB used |
-| Qwen3.5-9B (Q8_0, llama.cpp) | **79.8%** (74.2–84.8) | **48%** (38–58) | being re-measured | being re-checked |
+| Qwen3.5-9B (Q8_0, llama.cpp) | **79.8%** (74.2–84.8) | **48%** (38–58) | 12–45 tok/s (see note) | Barely: 15.7 GB used, and it slows sharply |
 | Qwen3.5-2B (Q8_0, llama.cpp) | **54.5%** (47.5–61.6) | **22%** (14–30) | 194–252 tok/s | Yes, 6.5 GB used |
 | Qwen3.5-0.8B (Q8_0, llama.cpp) | **15.2%** (10.1–20.2) | **12%** (6–19) | 268–384 tok/s | Yes, 6.0 GB used |
 
 The range in brackets is a 95% bootstrap interval. With 198 GPQA questions and 100 coding problems, two models whose ranges overlap may not really differ.
 
-The 9B's speed run looked wrong (far slower than a 9B should be, and using nearly all of the card's memory), so its speed is held back until it's re-run. Its accuracy scores are unaffected.
+The 9B is the odd one out. At 262K context the Q8_0 file plus its context cache uses 15.5 to 15.7 GB, and it runs far slower than a 9B model should: 37 to 45 tok/s on a short prompt, down to 12 to 16 tok/s on a 77K one, with a 6-minute wait before the first token. Two separate runs agree. We think part of it spills out of GPU memory, but haven't confirmed it. A smaller context or a smaller quant should fit; we haven't measured that yet. Its accuracy scores are unaffected.
 
 Writing speed is the spread of medians across prompt lengths of about 2.5K, 20K and 77K tokens. Full speed table: [results/speed.md](results/speed.md).
 
